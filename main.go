@@ -3,11 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	edad := 17
-	if edad >= 18 {
-		fmt.Println("eres mayor de edad")
-	} else {
-		fmt.Println("Eres menor de edad")
-	}
-
+	fmt.Println("Hola, Mundo!")
 }
